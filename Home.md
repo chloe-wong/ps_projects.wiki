@@ -1,10 +1,10 @@
 # Hello, welcome to my wiki! 
 
-# Web Scrapers 
+##  Web Scrapers 
 
-# Neo4J Experiments 
+## Neo4J Experiments 
 
-# Pathfinding Algorithms 
+## Pathfinding Algorithms 
 
-# 
+##
 
