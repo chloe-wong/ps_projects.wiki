@@ -8,7 +8,7 @@ My AO3 webscraper (linked) automates the downloading of written works from Archi
 
 My first few webscrapers often encountered traps or challenges: I have since learned to incorporate preventative measures into my webscrapers, such as random timers to simulate human web navigation behaviours. 
 
-After practising on websites with varying structures and becoming familiar with a consistent process, I am now more confident in scraping any website. In future, I would like to work on cracking tougher challenges: for example, scraping websites built on complex JavaScript and bypassing CAPTCHAs (which I believe may be achievable by implementing RCNNs). I would also like to expand my repertoire of libraries by learning to use Scrapy.
+My practise on websites with varying structures and familiarisation with the process has made me confident in scraping any website. In future, I would like to work on cracking tougher challenges: for example, scraping websites built on complex JavaScript and bypassing CAPTCHAs (which I believe may be achievable by implementing RCNNs). I would also like to expand my repertoire of libraries by learning to use Scrapy.
 
 
 
