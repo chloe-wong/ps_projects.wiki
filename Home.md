@@ -1,6 +1,6 @@
 # Hello, welcome to my wiki! 
 
-**##  Web Scrapers **
+## **Web Scrapers**
 
 After writing webscrapers during my work experience to gather various types of information (engineering tables from datasheets, text from academic journals, and images from across the Web) I have worked on expanding my webscraping skillset in my own time. 
 
