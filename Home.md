@@ -1,5 +1,14 @@
 # Hello, welcome to my wiki! 
 
+**## Neo4J Experiments **
+
+The COVID-19 pandemic saw widespread unemployment and financial strife across Malaysia: many families became unable to afford basic necessities, including food. During my work experience, I was tasked with building software to aid in food delivery by charting paths from foodbanks to the maximum possible number of needy homes: limitations included distance and carrier capacity.
+
+For this task, I learned about graph theory, graph databases (such as Neo4J) and modelled an abstracted version of Kuala Lumpur, keeping only the most salient information. My first and simplest version represented foodbanks and homes using two classes of nodes, and roads as the relationships connecting these nodes. I also learned Cypher (Neo4J's native query language) to query my graph. This built on my pre-existing knowledge of SQL gained from A-Level Computer Science, as Cypher uses commands similar to SQL albeit adapted for graph databases (instead of traditionally relational ones). My queries included locating unserviced homes, calculating paths originating from I built on my graph by adding more parameters to more closely model real-world situations: mainly, I added a traffic parameter, which considerably altered the results produced by the algorithms. 
+
+I believe graph theory will revolutionise many industries in the future: by simply storing an additional dimension of information - the relationship between nodes - it is able to model various real-world situations with greater detail and applicability. 
+
+
 ## **[Web Scrapers](https://github.com/chloe-wong/ps_projects/tree/main/webscrapers)**
 
 After writing webscrapers during my work experience to gather various types of information (engineering tables from datasheets, text from academic journals, and images from across the Web) I have worked on expanding my webscraping skillset in my own time. 
@@ -12,9 +21,7 @@ My practise on websites with varying structures and familiarisation with the pro
 
 
 
-**## Neo4J Experiments **
 
-During my work experience, I learned Cypher, Neo4J's native query language. This built on my pre-existing knowledge of SQL from A-Level, as Cypher uses similarly structured commands adapted here for graph databases (instead of SQL's relational ones). 
 
 ## Pathfinding Algorithms 
 
