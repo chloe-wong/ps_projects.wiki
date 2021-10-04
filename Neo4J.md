@@ -84,6 +84,7 @@ The algorithm goes through these stages:
 `LIMIT 1`
 
 The effects are visualised in the images below: 
+
 ![Cutting_down_paths](https://user-images.githubusercontent.com/66992547/135902034-22199262-200b-4a46-98f5-b503dc44d8dd.PNG)
 
 ***
@@ -100,6 +101,7 @@ To ensure the most urgent homes receive aid and also preserve serviced nodes, th
 `RETURN n`
 
 A new path will be returned when the pathfinding algorithm is run again: 
+
 ![last](https://user-images.githubusercontent.com/66992547/135902096-b71baa98-8592-4d32-835b-00f4b75a7f0b.PNG)
 
 
