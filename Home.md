@@ -1,4 +1,5 @@
 # Hello, welcome to my wiki! 
+(all code is linked in the headers)
 
 ## **[Graphs and Neo4J](https://github.com/chloe-wong/ps_projects/wiki/Neo4J:-Pathfinding-for-Food-Aid)**
 
@@ -18,11 +19,4 @@ After writing webscrapers during my work experience to gather various types of i
 My AO3 webscraper (linked) automates downloading PDFs of written works for use in machine learning: I used BeautifulSoup for scraping these static pages. For more dynamic pages, like Shutterstock, I use Selenium. I ensure I select the most efficient/suitable tools for scraping a particular website, based on complexity, amount of data, and webpage structure. 
 
 My first few webscrapers often encountered traps or challenges: I have since learned to incorporate preventative measures into my webscrapers, such as random timers to simulate human web navigation behaviours. In future, I would like to work on cracking tougher challenges: for example, scraping websites built on complex JavaScript and bypassing CAPTCHAs (which I believe may be achievable by implementing RCNNs).
-
-
-
-## Pathfinding Algorithms 
-
-## Emotion Classifier 
-After experimenting with models . Before this project, I knew little about what processing was or why it was needed. I now understand it is important 
 
