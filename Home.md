@@ -1,6 +1,6 @@
 # Hello, welcome to my wiki! 
 
-## **Graphs and Neo4J**
+## **[Graphs and Neo4J](https://github.com/chloe-wong/ps_projects/wiki/Neo4J:-Pathfinding-for-Food-Aid)**
 
 During my work experience, I designed a prototype software to optimise food aid delivery: this involved charting paths from foodbanks to the maximum possible number of needy homes: limitations included distance and carrier capacity.
 
