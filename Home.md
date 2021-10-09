@@ -18,5 +18,4 @@ After writing webscrapers during my work experience to gather various types of i
 
 My AO3 webscraper (linked) automates downloading PDFs of written works for use in machine learning: I used BeautifulSoup for scraping these static pages. For more dynamic pages, like Shutterstock, I use Selenium. I ensure I select the most efficient/suitable tools for scraping a particular website, based on complexity, amount of data, and webpage structure. 
 
-My first few webscrapers often encountered traps or challenges: I have since learned to incorporate preventative measures into my webscrapers, such as random timers to simulate human web navigation behaviours. In future, I would like to work on cracking tougher challenges: for example, scraping websites built on complex JavaScript and bypassing CAPTCHAs (which I believe may be achievable by implementing RCNNs).
-
+My first few webscrapers often encountered traps or challenges: I have since learned to incorporate preventative measures into my webscrapers, such as random timers to simulate human web navigation behaviours. In future, I would like to work on cracking tougher challenges: for example, scraping websites built on complex JavaScript.
